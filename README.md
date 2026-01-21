@@ -1,78 +1,102 @@
-Simulation and Analysis of Real-Time Task Scheduling Algorithms in an RTOS Environment
+RTOS Task Scheduling Simulator
+📌 Project Overview
 
-📖 Project Overview
+The RTOS Task Scheduling Simulator is a software-based simulation tool designed to model and analyze the behavior of real-time task scheduling algorithms used in Real-Time Operating Systems (RTOS). The simulator helps visualize how different scheduling strategies manage tasks with deadlines, execution times, and priorities under real-time constraints.
 
-    This project implements a software-based Real-Time Operating System (RTOS) task scheduling simulator to model, simulate, and analyze the behavior of different CPU scheduling algorithms under real-time constraints.
-
-    The simulator emulates essential RTOS kernel functionalities such as:
-
-        Task creation and management
-        Ready queue handling
-        Context switching
-        Preemption
-        Deadline miss detection
-        CPU utilization analysis
-
-    The primary objective is to study and compare real-time and non-real-time scheduling algorithms through simulation, visualization, and performance metrics.
+This project is developed as part of an academic curriculum to understand RTOS concepts through practical implementation.
 
 🎯 Objectives
 
-    Simulate RTOS task scheduling behavior in a controlled environment
-    Implement and compare multiple scheduling algorithms
-    Analyze deadline compliance and CPU utilization
-    Demonstrate core RTOS concepts aligned with academic syllabus
-    Provide Gantt charts and scheduling timelines for visualization
+To simulate real-time task scheduling algorithms
 
-⚙️ Features
+To analyze CPU scheduling behavior under different constraints
 
-    Task Control Block (TCB) based task modeling
-    System clock–driven RTOS kernel simulation
-    Preemptive and non-preemptive scheduling
-    Deadline miss detection
-    Scheduling timeline generation
-    CPU idle time and utilization calculation
-    Modular and extensible architecture
+To compare performance metrics such as waiting time, turnaround time, and deadline misses
 
-🧠 Scheduling Algorithms Implemented
-    
-    Non-Real-Time Scheduling
-    First Come First Serve (FCFS)
-    Shortest Job First (SJF)
-    Priority Scheduling
-    Round Robin (RR)
-    Real-Time Scheduling
-    Earliest Deadline First (EDF)
-    Rate Monotonic Scheduling (RM)
-    Deadline Monotonic Scheduling (DM)
+To visualize task execution using Gantt charts
 
-🧩 RTOS Concepts Demonstrated
+🧩 Features
 
-    Task states: NEW, READY, RUNNING, BLOCKED, COMPLETED
-    Context switching
-    Preemption
-    Real-time deadlines
-    Periodic task behavior
-    Kernel-level scheduling decisions
+Task modeling with:
+
+Arrival time
+
+Execution time
+
+Deadline
+
+Priority
+
+Modular RTOS-like kernel structure
+
+Multiple scheduling algorithms implemented
+
+Performance metric analysis
+
+Visual Gantt chart representation
+
+⚙️ Scheduling Algorithms Implemented
+
+FCFS – First Come First Serve
+
+SJF – Shortest Job First
+
+Priority Scheduling
+
+Round Robin
+
+EDF – Earliest Deadline First
+
+RM – Rate Monotonic Scheduling
+
+How to Run the Simulator
+Prerequisites
+
+Python 3.10 or above
+
+Steps
+git clone https://github.com/<your-username>/rtos_task_scheduling_simulator.git
+cd rtos_task_scheduling_simulator
+python main.py
 
 📊 Output
 
-    Scheduling timeline (time vs running task)
-    Gantt charts for visual scheduling analysis
-    Deadline miss statistics
-    CPU utilization and idle time
-    Comparative analysis between algorithms
+Console-based scheduling results
 
-🧪 Applications
+Task execution order
 
-    Academic RTOS course project
-    Scheduling algorithm analysis
-    RTOS behavior visualization
-    Real-time systems learning aid    
+Deadline miss detection
 
-🔮 Future Enhancements
+Gantt chart visualization of task execution timeline
 
-    GUI-based visualization
-    Multi-core scheduling simulation
-    Interrupt handling simulation
-    Priority inheritance for resource sharing
-    Real-time workload generator    
+🧠 Learning Outcomes
+
+Practical understanding of RTOS scheduling concepts
+
+Insight into real-time constraints and deadline handling
+
+Hands-on experience with modular software design
+
+Visualization of scheduling behavior for better analysis
+
+🚀 Future Enhancements
+
+Preemptive scheduling support
+
+Context switch overhead modeling
+
+GUI-based visualization
+
+Support for sporadic and aperiodic tasks
+
+Real-time simulation with clock ticks
+
+👨‍💻 Authors
+
+Hari Krishnan P S
+Department of Electronics & Communication Engineering
+RSET
+
+📄 License
+
+This project is intended for academic and educational use.
